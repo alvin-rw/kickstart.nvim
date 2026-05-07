@@ -82,7 +82,7 @@ it's recommended to track it in version control (see `:help vim.pack-lockfile`).
 <details><summary> Linux and Mac </summary>
 
 ```sh
-git clone https://github.com/nvim-lua/kickstart.nvim.git "${XDG_CONFIG_HOME:-$HOME/.config}"/nvim
+git clone https://github.com/alvin-rw/kickstart.nvim.git "${XDG_CONFIG_HOME:-$HOME/.config}"/nvim && git -C "${XDG_CONFIG_HOME:-$HOME/.config}"/nvim switch config
 ```
 
 </details>
@@ -92,13 +92,13 @@ git clone https://github.com/nvim-lua/kickstart.nvim.git "${XDG_CONFIG_HOME:-$HO
 If you're using `cmd.exe`:
 
 ```
-git clone https://github.com/nvim-lua/kickstart.nvim.git "%localappdata%\nvim"
+git clone https://github.com/alvin-rw/kickstart.nvim.git "%localappdata%\nvim" && git -C "${XDG_CONFIG_HOME:-$HOME/.config}"/nvim switch config
 ```
 
 If you're using `powershell.exe`
 
 ```
-git clone https://github.com/nvim-lua/kickstart.nvim.git "${env:LOCALAPPDATA}\nvim"
+git clone https://github.com/alvin-rw/kickstart.nvim.git "${env:LOCALAPPDATA}\nvim" && git -C "${XDG_CONFIG_HOME:-$HOME/.config}"/nvim switch config
 ```
 
 </details>
